@@ -24,8 +24,8 @@ Your project must have a `.submit` file downloaded from your course's submit ser
 
 ### Submitting a Project
 
-1. Open the Command Palette (`Ctrl+Shift+P` or `Cmd+Shift+P`)
-2. Type "Submit Project to Server" and press Enter
+1. Open the Command Palette (`Ctrl+Shift+P` or `Cmd+Shift+P`) or press the button in the lower left hand corner
+2. Type "Submit Project to Server"  and press Enter
 3. Follow the authentication prompts:
    - **For LDAP**: Enter your DirectoryID and password
    - **For OpenID**: Copy the submission credentials from the browser

@@ -1,9 +1,10 @@
 {
   "name": "umd-submit-server-extension",
-  "displayName": "umd-submit-server-extension",
+  "displayName": "UMD Submit 2025 Extension",
   "description": "Submit course projects to umd submit server",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "publisher": "Useless-Coding",
+  "icon": "icon.png",
   "repository": {
     "type": "git",
     "url": "https://github.com/warforged5/umd-submit-server-extension"
